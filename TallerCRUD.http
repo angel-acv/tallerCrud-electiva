@@ -1,0 +1,6 @@
+@TallerCRUD_HostAddress = http://localhost:5188
+
+GET {{TallerCRUD_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

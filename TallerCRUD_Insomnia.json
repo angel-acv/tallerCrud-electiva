@@ -1,0 +1,156 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2026-05-22",
+  "__export_source": "insomnia",
+  "resources": [
+    {
+      "_id": "wrk_taller_crud",
+      "_type": "workspace",
+      "name": "TallerCRUD - Minimal APIs",
+      "description": "CRUD Relacional con Minimal APIs - Categorías y Productos"
+    },
+    {
+      "_id": "fld_categorias",
+      "_type": "request_group",
+      "parentId": "wrk_taller_crud",
+      "name": "Categorias"
+    },
+    {
+      "_id": "fld_productos",
+      "_type": "request_group",
+      "parentId": "wrk_taller_crud",
+      "name": "Productos"
+    },
+    {
+      "_id": "req_root",
+      "_type": "request",
+      "parentId": "wrk_taller_crud",
+      "name": "Info API",
+      "method": "GET",
+      "url": "http://localhost:5188/",
+      "body": {},
+      "headers": []
+    },
+    {
+      "_id": "req_cat_crear",
+      "_type": "request",
+      "parentId": "fld_categorias",
+      "name": "Crear Categoría",
+      "method": "POST",
+      "url": "http://localhost:5188/api/categorias",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"nombre\": \"Electrónica\",\n  \"descripcion\": \"Dispositivos y accesorios electrónicos\"\n}"
+      },
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ]
+    },
+    {
+      "_id": "req_cat_listar",
+      "_type": "request",
+      "parentId": "fld_categorias",
+      "name": "Listar Categorías",
+      "method": "GET",
+      "url": "http://localhost:5188/api/categorias",
+      "body": {},
+      "headers": []
+    },
+    {
+      "_id": "req_cat_obtener",
+      "_type": "request",
+      "parentId": "fld_categorias",
+      "name": "Obtener Categoría por ID",
+      "method": "GET",
+      "url": "http://localhost:5188/api/categorias/1",
+      "body": {},
+      "headers": []
+    },
+    {
+      "_id": "req_cat_actualizar",
+      "_type": "request",
+      "parentId": "fld_categorias",
+      "name": "Actualizar Categoría",
+      "method": "PUT",
+      "url": "http://localhost:5188/api/categorias/1",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"nombre\": \"Electrónica y Tecnología\",\n  \"descripcion\": \"Descripción actualizada\"\n}"
+      },
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ]
+    },
+    {
+      "_id": "req_cat_eliminar",
+      "_type": "request",
+      "parentId": "fld_categorias",
+      "name": "Eliminar Categoría",
+      "method": "DELETE",
+      "url": "http://localhost:5188/api/categorias/1",
+      "body": {},
+      "headers": []
+    },
+    {
+      "_id": "req_prod_crear",
+      "_type": "request",
+      "parentId": "fld_productos",
+      "name": "Crear Producto",
+      "method": "POST",
+      "url": "http://localhost:5188/api/productos",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"nombre\": \"Laptop Lenovo\",\n  \"descripcion\": \"Intel i5, 8GB RAM, 256GB SSD\",\n  \"precio\": 2500000,\n  \"stock\": 10,\n  \"categoriaId\": 1\n}"
+      },
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ]
+    },
+    {
+      "_id": "req_prod_listar",
+      "_type": "request",
+      "parentId": "fld_productos",
+      "name": "Listar Productos",
+      "method": "GET",
+      "url": "http://localhost:5188/api/productos",
+      "body": {},
+      "headers": []
+    },
+    {
+      "_id": "req_prod_obtener",
+      "_type": "request",
+      "parentId": "fld_productos",
+      "name": "Obtener Producto por ID",
+      "method": "GET",
+      "url": "http://localhost:5188/api/productos/1",
+      "body": {},
+      "headers": []
+    },
+    {
+      "_id": "req_prod_actualizar",
+      "_type": "request",
+      "parentId": "fld_productos",
+      "name": "Actualizar Producto",
+      "method": "PUT",
+      "url": "http://localhost:5188/api/productos/1",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"nombre\": \"Laptop Pro\",\n  \"descripcion\": \"Intel i7, 16GB RAM\",\n  \"precio\": 3800000,\n  \"stock\": 5,\n  \"categoriaId\": 1\n}"
+      },
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ]
+    },
+    {
+      "_id": "req_prod_eliminar",
+      "_type": "request",
+      "parentId": "fld_productos",
+      "name": "Eliminar Producto",
+      "method": "DELETE",
+      "url": "http://localhost:5188/api/productos/1",
+      "body": {},
+      "headers": []
+    }
+  ]
+}
